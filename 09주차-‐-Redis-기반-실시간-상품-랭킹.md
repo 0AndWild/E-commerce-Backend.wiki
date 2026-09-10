@@ -1,6 +1,6 @@
 원본 PR: [9주차 · Volume 9 · #137](https://github.com/loopers-labs/loop-pack-be-l2-vol4-kotlin/pull/137)
 
-> **설계 포인트:** 일별 랭킹의 빠른 반영을 우선하고, 장기 보관·복구의 한계는 날짜별 key와 명시적인 확장 과제로 관리했다.
+> **설계 포인트:** 일별 랭킹의 빠른 반영을 우선하고, 장기 보관·복구의 한계는 날짜별 key와 명시적인 확장 방향으로 관리했다.
 
 ## 배경
 
@@ -57,8 +57,6 @@ Redis 유실·TTL 만료 후 과거 랭킹 복구와 기간별 조회에 한계�
 carry-over 대상 수·비율은 상품 수와 랭킹 변동성을 보며 조정한다. Redis MEMORY USAGE, projection lag, consumer 처리량, DLT, Redis update latency 측정도 필요하다.
 
 ---
-
-구현 내용과 설계 판단은 원본 PR을 기준으로 요약했다. 검증 항목은 PR의 기록·기준이며, Wiki 작성 과정에서 테스트를 새로 실행한 결과는 아니다.
 
 **주차별 이동**
 
