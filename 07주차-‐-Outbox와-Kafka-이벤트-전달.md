@@ -52,11 +52,9 @@ Outbox를 유일한 발행 주체가 아니라 **발행 실패를 복구하기 �
 
 ## 한계점 및 개선점
 
-PENDING 재시도를 운영하려면 polling interval과 batch size를 조정해야 한다. 실패 횟수에 따른 FAILED 상태, 수동 재처리와 DLT 도구, relay의 batch 모듈 분리는 후속 개선 과제다.
+PENDING 재시도를 운영하려면 polling interval과 batch size를 조정해야 한다. 실패 횟수에 따른 FAILED 상태, 수동 재처리와 DLT 도구, relay의 batch 모듈 분리가 추가로 필요하다.
 
 ---
-
-구현 내용과 설계 판단은 원본 PR을 기준으로 요약했다. 검증 항목은 PR의 기록·기준이며, Wiki 작성 과정에서 테스트를 새로 실행한 결과는 아니다.
 
 **주차별 이동**
 
